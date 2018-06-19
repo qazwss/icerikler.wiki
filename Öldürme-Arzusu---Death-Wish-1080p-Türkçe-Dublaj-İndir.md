@@ -1,0 +1,3 @@
+Öldürme Arzusu, 2018 yılında sinema severler ile buluşan aksiyon, suç ve gerilim türünde oldukça başarılı bir yapımdır. Yönetmenliğini Eli Roth’un yaptığı filmin oyunculuklarını ise Bruce Willis, Vincent D’Onofrio, Elisabeth Shue gibi ünlü isimler üstleniyor. Sitemizden 1080p kalitesinde Türkçe dublaj seçenekli indirip, izleyebileceğiniz filmin konusu ise: Kızının saldırıya uğraması sonucunda intikam almak için yanıp tutuşmaktadır. Adaleti kendisi dağıtmak için kızını bu hale getirenlerin peşine düşecektir. Keyifli seyirler.
+
+[İndirmek için sitemize buyurun](https://indir.pub/filmler/oldurme-arzusu-2018-1080p-turkce-dublaj-tek-link-indir/).
