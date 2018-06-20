@@ -1,0 +1,4 @@
+
+Kalbimin Sultanı 2.Bölüm indir, STAR TV kanalında 2018 yaz sezonu için yayınlanan komedi, dram ve tarihi türde oldukça güzel ve yeni bir dizidir. Başrollerinde Ali Ersan Duru, Aleksandra Nikiforova, Emel Çölgeçen gibi önemli isimlerin yer aldığı yapım Çarşamba günleri ekranlarda olacak. Sitemizden bu bölümü drive, mailru ve daha sonra torrent linkleriyle olmak üzere indirip, izleyebilirsiniz. Sultan Mahmut ve öğretmen Anna'nın tanışmasını ve sonrasında gerçekleşen olayları konu edinen yapımı her hafta sitemizde bulabileceksiniz. Keyifli seyirler.
+
+[kalbimin sultanı 2.bölümü indir](https://indir.pub/diziler/kalbimin-sultani-2-bolum-indir-20-06-2018-720p-hd-tek-link/)
